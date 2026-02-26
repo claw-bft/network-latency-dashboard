@@ -1,0 +1,27 @@
+{
+  "records": [
+    {
+      "timestamp": "2026-02-26T19:13:43.951549",
+      "data": {
+        "GitHub": {
+          "status": "success",
+          "min": 135.0,
+          "max": 137.0,
+          "avg": 136.0,
+          "loss": 0.0
+        },
+        "Google": {
+          "status": "failed",
+          "error": "Host unreachable"
+        },
+        "Baidu": {
+          "status": "success",
+          "min": 10.6,
+          "max": 10.9,
+          "avg": 10.7,
+          "loss": 0.0
+        }
+      }
+    }
+  ]
+}
